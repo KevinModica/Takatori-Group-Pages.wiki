@@ -4,9 +4,9 @@ Correlation functions in general measure the covariance of random variables at d
 
 Wikipedia provides a good mathematical description of the correlation function in statistical mechanics https://en.wikipedia.org/wiki/Correlation_function_(statistical_mechanics).
 
-I also like this intro [Grigera_2021_J._Phys._Complex._2_045016](https://github.com/KevinModica/Takatori-Group-Pages/main/Files/Grigera_2021_J._Phys._Complex._2_045016.pdf)
+I also like this intro [Grigera_2021_J._Phys._Complex._2_045016](/Files/Grigera_2021_J._Phys._Complex._2_045016.pdf)
 
-[Test](./main/Files/Rigidbody_ref.pdf)
+[Test](/Files/Rigidbody_ref.pdf)
 
 The most general description of correlation function is as the average of the scalar product of two random (possibly vectorial or tensorial) variables at a distance $\mathbf{r}$ and lag time $\tau$. 
 
