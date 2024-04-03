@@ -4,21 +4,22 @@ Correlation functions in general measure the covariance of random variables at d
 
 Wikipedia provides a good mathematical description of the correlation function in statistical mechanics https://en.wikipedia.org/wiki/Correlation_function_(statistical_mechanics).
 
-I also like this intro [Grigera_2021_J._Phys._Complex._2_045016](Grigera_2021_J._Phys._Complex._2_045016.pdf)
+I also like this intro [Grigera_2021_J._Phys._Complex._2_045016](https://github.com/KevinModica/Takatori-Group-Pages/Files/Grigera_2021_J._Phys._Complex._2_045016.pdf)
 
 
 The most general description of correlation function is as the average of the scalar product of two random (possibly vectorial or tensorial) variables at a distance $\mathbf{r}$ and lag time $\tau$. 
 
-$$
+```math
 C_{v1,v2}(\mathbf{r},\tau) = \langle \mathbf{v}_1(\mathbf{R+r},t+\tau) \cdot \mathbf{v}_2^*(\mathbf{R},t) \rangle 
-$$
+```
+
 *It is a matter of convention whether one subtracts the uncorrelated product.* $\langle \mathbf{v}_1(\mathbf{R+r},t+\tau)\rangle \cdot \langle \mathbf{v}_2^*(\mathbf{R},t)\rangle$ , but the uncorrelated product is often zero anyway. Similarly, it is a matter of convention whether to divide by the standard deviations of the individual variables. Generally I think it is good practice to do so though because it normalizes between 0 and 1, but that is not included in the formula above. 
 **WIP Have to check how r is made a scalar?**
 
 
 More commonly people split them into two **types** of correlation functions. 
 1. A time correlation function, including auto-correlation. (aka the same particle or location changing with time so $\mathbf{r=0}$)
-2. A spatial correlation function. (aka $\tau=0$)  (see [Radial distribution functions - GROMACS 2023.3 documentation](Radial%20distribution%20functions%20-%20GROMACS%202023.3%20documentation.pdf)
+2. A spatial correlation function. (aka $\tau=0$)  (see [Radial distribution functions - GROMACS 2023.3 documentation](https://github.com/KevinModica/Takatori-Group-Pages/Files/Radial%20distribution%20functions%20-%20GROMACS%202023.3%20documentation.pdf)
 3. Radial distribution functions)
 
 I then find it useful to consider the **calculation** of the correlation function in two ways:
