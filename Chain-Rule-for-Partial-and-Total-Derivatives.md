@@ -3,9 +3,11 @@
 
 For functions of one variable, things are easy. We are normally taught to use the notation.
 
-$$
-F(x) = f(g(x)),  F'(x) = f'(g(x))g'(x)
-$$
+
+```math
+F(x) = f(g(x)), \; \; \;  F'(x) = f'(g(x))g'(x)
+```
+
 
 But to be more precise, what we are doing is.
 
